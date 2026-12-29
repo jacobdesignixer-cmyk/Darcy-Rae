@@ -1,0 +1,598 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Photography by Darcy Rae | Luxury Pet Photography — Flat Rock, NC</title>
+  <meta name="description" content="Luxury pet photography capturing timeless portraits of you and your beloved companions in natural light and stunning locations across Western North Carolina." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Questrial&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Subtle grain overlay for filmic fine-art texture -->
+  <div class="film-grain" aria-hidden="true"></div>
+
+  <!-- Scroll Progress Bar (top edge) -->
+  <div class="top-scroll-progress" aria-hidden="true">
+    <div class="top-scroll-progress__bar" id="topProgressBar"></div>
+  </div>
+
+  <!-- Fixed Side Section Rail (inspired by editorial tour layout) -->
+  <nav class="side-rail" aria-label="Section progress navigation">
+    <div class="side-rail__line" aria-hidden="true">
+      <div class="side-rail__line-fill" id="sideRailFill"></div>
+    </div>
+    <a href="#home" class="side-rail__item is-active" data-section="home" aria-label="Hero">
+      <span class="side-rail__num">01</span>
+      <span class="side-rail__label">Home</span>
+    </a>
+    <a href="#showcase" class="side-rail__item" data-section="showcase" aria-label="Featured Showcase">
+      <span class="side-rail__num">02</span>
+      <span class="side-rail__label">Featured</span>
+    </a>
+    <a href="#about" class="side-rail__item" data-section="about" aria-label="About Darcy">
+      <span class="side-rail__num">03</span>
+      <span class="side-rail__label">About</span>
+    </a>
+    <a href="#portfolio" class="side-rail__item" data-section="portfolio" aria-label="Portfolio Gallery">
+      <span class="side-rail__num">04</span>
+      <span class="side-rail__label">Portfolio</span>
+    </a>
+    <a href="#experience" class="side-rail__item" data-section="experience" aria-label="Sessions">
+      <span class="side-rail__num">05</span>
+      <span class="side-rail__label">Sessions</span>
+    </a>
+    <a href="#testimonials" class="side-rail__item" data-section="testimonials" aria-label="Testimonials">
+      <span class="side-rail__num">06</span>
+      <span class="side-rail__label">Reviews</span>
+    </a>
+    <a href="#contact" class="side-rail__item" data-section="contact" aria-label="Contact">
+      <span class="side-rail__num">07</span>
+      <span class="side-rail__label">Contact</span>
+    </a>
+  </nav>
+
+  <!-- Right-edge Vertical Caption Rail -->
+  <div class="side-caption" aria-hidden="true">
+    <span>FLAT ROCK, NC &nbsp;·&nbsp; WESTERN NORTH CAROLINA</span>
+  </div>
+
+  <!-- Top Navigation -->
+  <header class="site-header" id="siteHeader">
+    <a href="#home" class="brand-logo" aria-label="Photography by Darcy Rae Home">
+      <img src="assets/images/logo.png" alt="Photography by Darcy Rae" class="brand-logo__img" />
+    </a>
+
+    <nav class="primary-nav" id="primaryNav" aria-label="Primary navigation">
+      <a href="#home" class="primary-nav__link">Home</a>
+      <a href="#showcase" class="primary-nav__link">Stories</a>
+      <a href="#portfolio" class="primary-nav__link">Portfolio</a>
+      <a href="#about" class="primary-nav__link">About</a>
+      <a href="#testimonials" class="primary-nav__link">Testimonials</a>
+      <a href="#contact" class="primary-nav__link">Contact</a>
+    </nav>
+
+    <div class="header-actions">
+      <a href="#contact" class="btn-outline-gold header-cta">Let's Talk</a>
+      <button class="nav-toggle" id="navToggle" type="button" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="primaryNav">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- 01. CINEMATIC FULL-BLEED HERO -->
+    <section id="home" class="hero" aria-label="Hero">
+      <div class="hero__media" id="heroMedia">
+        <div class="hero__slide is-active" data-slide="0">
+          <img src="assets/images/p04.jpg" alt="Two black and white border collies in a misty tall-tree forest" fetchpriority="high" />
+        </div>
+        <div class="hero__slide" data-slide="1">
+          <img src="assets/images/p07.jpg" alt="Border collie overlooking Blue Ridge Mountain views" />
+        </div>
+        <div class="hero__slide" data-slide="2">
+          <img src="assets/images/p22.jpg" alt="English cocker spaniel at sunset on a dock" />
+        </div>
+        <div class="hero__slide" data-slide="3">
+          <img src="assets/images/p03.jpg" alt="Golden red retriever sitting in misty sunlit woods" />
+        </div>
+        <div class="hero__vignette" aria-hidden="true"></div>
+        <canvas id="heroParticles" class="hero__particles" aria-hidden="true"></canvas>
+      </div>
+
+      <div class="hero__content" id="heroContent">
+        <p class="hero__eyebrow reveal-hero">Luxury Pet Photography &nbsp;·&nbsp; Flat Rock, NC</p>
+        <h1 class="hero__title" aria-label="Photography by Darcy Rae">
+          <span class="hero__title-sub">PHOTOGRAPHY BY</span>
+          <span class="hero__title-main" id="heroTitleMain">DARCY RAE</span>
+        </h1>
+        <p class="hero__tagline reveal-hero">
+          Capturing timeless portraits of you and your beloved companions in natural light and stunning locations across Western North Carolina.
+        </p>
+        <div class="hero__actions reveal-hero">
+          <a href="#portfolio" class="btn-gold">Explore Portfolio</a>
+          <a href="#contact" class="btn-ghost">Contact Me</a>
+        </div>
+      </div>
+
+      <!-- Hero bottom controls (echoing editorial tour reference) -->
+      <div class="hero__footer">
+        <div class="hero__pager">
+          <button type="button" class="circle-btn" id="heroPrev" aria-label="Previous hero photograph">
+            <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M15 18l-6-6 6-6"/></svg>
+          </button>
+          <span class="hero__counter" id="heroCounter">01 / 04</span>
+          <button type="button" class="circle-btn" id="heroNext" aria-label="Next hero photograph">
+            <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M9 6l6 6-6 6"/></svg>
+          </button>
+        </div>
+
+        <a href="#showcase" class="hero__scroll-cue" aria-label="Scroll to featured showcase">
+          <span>Scroll to Explore</span>
+          <div class="hero__scroll-line"></div>
+        </a>
+
+        <div class="hero__location">
+          <span class="hero__slide-name" id="heroSlideName">Misty Forest Guardians</span>
+          <span class="hero__slide-place">Western North Carolina</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- 02. FEATURED SIGNATURE SHOWCASE SLIDER (inspired by character slider reference) -->
+    <section id="showcase" class="showcase" aria-label="Featured Portrait Stories">
+      <div class="showcase__backdrop" id="showcaseBackdrop" aria-hidden="true"></div>
+      <div class="container showcase__inner">
+        <div class="showcase__info">
+          <p class="eyebrow">Signature Series</p>
+          <h2 class="showcase__title" id="showcaseTitle">Misty Forest</h2>
+          <p class="showcase__subtitle" id="showcaseSubtitle">Natural Light &nbsp;·&nbsp; Woodland Serenity</p>
+          <p class="showcase__desc" id="showcaseDesc">
+            Deep in the quiet emerald canopy of Western North Carolina, filtered morning mist transforms familiar woodland trails into timeless fine-art stages for your dog's true spirit.
+          </p>
+          <button type="button" class="btn-outline-gold" id="showcaseOpenBtn">View Full Frame</button>
+        </div>
+
+        <div class="showcase__stage">
+          <div class="showcase__frame" id="showcaseFrame">
+            <img src="assets/images/p04.jpg" alt="Two black and white border collies in a misty forest" id="showcaseMainImg" />
+            <div class="showcase__frame-glow" aria-hidden="true"></div>
+            <span class="showcase__frame-index" id="showcaseIndex">01</span>
+          </div>
+          <p class="showcase__caption" id="showcaseCaption">
+            "It's about capturing the essence of your life with them."
+          </p>
+        </div>
+
+        <div class="showcase__thumbs" id="showcaseThumbs" aria-label="Select featured story thumbnail"></div>
+      </div>
+
+      <div class="showcase__avatars" id="showcaseAvatars" aria-label="Quick select portrait"></div>
+    </section>
+
+    <!-- 03. ABOUT / THE STORY (inspired by split editorial layout) -->
+    <section id="about" class="about" aria-label="About Darcy Rae">
+      <div class="container">
+        <div class="about__grid">
+          <div class="about__header reveal-up">
+            <p class="eyebrow">The Artist Behind the Lens</p>
+            <h2 class="section-title">Hi, I'm <span class="gold-italic">Darcy!</span></h2>
+            <p class="about__subtitle">Luxury pet photographer based in Flat Rock, NC</p>
+          </div>
+
+          <div class="about__copy reveal-up">
+            <p>
+              My world revolves around dogs and always has. My father started training field dogs when he was in high school and many years later started a dog boarding and grooming facility in Illinois with my mother. We ran the kennel as a family for 20 years. In college, I brought home my first border collie. I began training and competing in agility with him and have since been around the world with my dogs.
+            </p>
+            <p>
+              I wanted to better document the unique adventures I had with my dogs, which lead me to photography. It quickly turned into yet another obsession and I found a natural gift for composition and artistic expression. My passion and talents have lead me to being able to offer individualized photography and videography services to you. The years with our dogs pass all too fast. Don't let them slip by without capturing their light and the essence of your life together with photographs that will last forever.
+            </p>
+            <a href="#contact" class="text-link-gold">
+              <span>Let's plan your session</span>
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+            </a>
+          </div>
+        </div>
+
+        <!-- Overlapping atmospheric dual images (verbatim Darcy Rae About photos) -->
+        <div class="about__visuals">
+          <figure class="about__photo about__photo--main scroll-zoom-card">
+            <div class="scroll-zoom-media">
+              <img src="assets/images/about-darcy.jpg" alt="Darcy Rae sitting on a shoreline holding a brown-and-white spaniel with a black-and-white border collie beside her" loading="lazy" />
+            </div>
+            <figcaption>Darcy with Cosmo &amp; Tango</figcaption>
+          </figure>
+
+          <figure class="about__photo about__photo--secondary scroll-zoom-card">
+            <div class="scroll-zoom-media">
+              <img src="assets/images/about-river.jpg" alt="Black-and-white border collie Cosmo standing in Bald River shaking water droplets" loading="lazy" />
+            </div>
+            <figcaption>Bald River &nbsp;·&nbsp; Cosmo in motion</figcaption>
+          </figure>
+        </div>
+
+        <!-- Compact editorial strip (echoing tour reference thumbnail row) -->
+        <div class="about__strip" aria-label="Selected highlights">
+          <button type="button" class="about__strip-item" data-lightbox-src="assets/images/p01.jpg" data-lightbox-alt="Small brown-and-white spaniel sitting on a rock in front of a waterfall"><img src="assets/images/p01.jpg" alt="Spaniel by waterfall" loading="lazy" /></button>
+          <button type="button" class="about__strip-item" data-lightbox-src="assets/images/p02.jpg" data-lightbox-alt="Black-and-white border collie lying on a mossy rock in front of a waterfall"><img src="assets/images/p02.jpg" alt="Border collie at waterfall" loading="lazy" /></button>
+          <button type="button" class="about__strip-item" data-lightbox-src="assets/images/p16.jpg" data-lightbox-alt="Border collie running on the beach"><img src="assets/images/p16.jpg" alt="Border collie running on beach" loading="lazy" /></button>
+          <button type="button" class="about__strip-item" data-lightbox-src="assets/images/p35.jpg" data-lightbox-alt="Nova Scotia duck tolling retriever puppy"><img src="assets/images/p35.jpg" alt="Nova Scotia duck tolling retriever puppy" loading="lazy" /></button>
+          <button type="button" class="about__strip-item" data-lightbox-src="assets/images/p40.jpg" data-lightbox-alt="White-and-orange Brittany spaniel standing on a wooden bridge with autumn foliage"><img src="assets/images/p40.jpg" alt="Dog on autumn wooden bridge" loading="lazy" /></button>
+          <button type="button" class="about__strip-item" data-lightbox-src="assets/images/p22.jpg" data-lightbox-alt="English cocker spaniel sunset on dock"><img src="assets/images/p22.jpg" alt="English cocker spaniel sunset on dock" loading="lazy" /></button>
+        </div>
+      </div>
+    </section>
+
+    <!-- 04. SCROLL-ZOOM PORTFOLIO GALLERY (ALL 40 DARCY RAE IMAGES) -->
+    <section id="portfolio" class="portfolio" aria-label="Portfolio Gallery">
+      <div class="portfolio__intro container">
+        <p class="eyebrow">Selected Works &nbsp;·&nbsp; 40 Frames</p>
+        <h2 class="portfolio__heading">PORTFOLIO</h2>
+        <p class="portfolio__lead">
+          Every photograph is a quiet heirloom — rendered in natural light across waterfalls, misty ridges, golden docks, and open shores. Scroll through and watch each frame breathe closer.
+        </p>
+
+        <div class="portfolio__controls">
+          <div class="filter-tabs" role="tablist" aria-label="Filter gallery by mood">
+            <button type="button" class="filter-tab is-active" role="tab" aria-selected="true" data-filter="all">All <span>40</span></button>
+            <button type="button" class="filter-tab" role="tab" aria-selected="false" data-filter="forest">Forest &amp; Mist</button>
+            <button type="button" class="filter-tab" role="tab" aria-selected="false" data-filter="water">Water &amp; Shores</button>
+            <button type="button" class="filter-tab" role="tab" aria-selected="false" data-filter="mountains">Mountains &amp; Trails</button>
+            <button type="button" class="filter-tab" role="tab" aria-selected="false" data-filter="portraits">Portraits</button>
+          </div>
+
+          <div class="layout-toggle" aria-label="Gallery layout">
+            <button type="button" class="layout-btn is-active" data-layout="editorial" title="Cinematic 2-Column Editorial (Nanuq style)">
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor"><rect x="3" y="3" width="8" height="8" rx="1"/><rect x="13" y="3" width="8" height="8" rx="1"/><rect x="3" y="13" width="8" height="8" rx="1"/><rect x="13" y="13" width="8" height="8" rx="1"/></svg>
+              <span>Editorial</span>
+            </button>
+            <button type="button" class="layout-btn" data-layout="cinematic" title="Large Scroll-Zoom Stream">
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor"><rect x="3" y="3" width="18" height="8" rx="1"/><rect x="3" y="13" width="18" height="8" rx="1"/></svg>
+              <span>Zoom Stream</span>
+            </button>
+            <button type="button" class="layout-btn" data-layout="sheet" title="3-Column Contact Sheet">
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor"><rect x="2" y="4" width="5.5" height="7" rx="1"/><rect x="9.25" y="4" width="5.5" height="7" rx="1"/><rect x="16.5" y="4" width="5.5" height="7" rx="1"/><rect x="2" y="13" width="5.5" height="7" rx="1"/><rect x="9.25" y="13" width="5.5" height="7" rx="1"/><rect x="16.5" y="13" width="5.5" height="7" rx="1"/></svg>
+              <span>Grid</span>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Full-bleed dark gallery inspired by Nanuq with scroll-driven zoom -->
+      <div class="gallery-grid is-editorial" id="galleryGrid" aria-live="polite"></div>
+
+      <div class="portfolio__closing container">
+        <p class="portfolio__closing-text">
+          Want to see your companion framed in natural light?
+          <a href="#contact" class="gold-underline">Start a conversation with Darcy.</a>
+        </p>
+      </div>
+    </section>
+
+    <!-- PULLQUOTE BANNER (verbatim from Darcy Rae About page) -->
+    <section class="quote-banner" aria-label="Artist statement">
+      <div class="quote-banner__bg scroll-zoom-media">
+        <img src="assets/images/about-quote-beach.jpg" alt="Black-and-white border collie sitting on wet sand at the beach with reflection" loading="lazy" />
+      </div>
+      <div class="quote-banner__overlay" aria-hidden="true"></div>
+      <div class="container quote-banner__content reveal-up">
+        <span class="quote-mark" aria-hidden="true">&ldquo;</span>
+        <blockquote>
+          My photography is not just about capturing the individuality of your pet; it's about capturing the essence of your life with them.
+        </blockquote>
+        <cite>&mdash; Darcy Rae</cite>
+      </div>
+    </section>
+
+    <!-- 05. SESSIONS / EXPERIENCE (inspired by "EDICIONES" 3-card layout — no invented prices) -->
+    <section id="experience" class="experience" aria-label="Photography and Videography Services">
+      <div class="container">
+        <div class="experience__head reveal-up">
+          <p class="eyebrow">Individualized Services</p>
+          <h2 class="section-title">Sessions &amp; <span class="gold-italic">Experiences</span></h2>
+          <p class="experience__sub">Tailored photography and videography crafted around your pet's personality and the places you love across Western North Carolina and beyond.</p>
+        </div>
+
+        <div class="cards-grid">
+          <article class="session-card reveal-up">
+            <div class="session-card__media">
+              <img src="assets/images/p02.jpg" alt="Border collie lying on mossy rock at a waterfall" loading="lazy" />
+              <span class="session-card__tag">01</span>
+            </div>
+            <div class="session-card__body">
+              <h3>Signature Portraits</h3>
+              <p class="session-card__lead">Timeless natural-light artwork of your beloved companion.</p>
+              <ul class="session-card__list">
+                <li>Thoughtfully scouted Western NC locations</li>
+                <li>Calm, patient, dog-first pacing</li>
+                <li>Fine-art editing in rich, timeless tones</li>
+                <li>Tailored for puppies, adults &amp; seniors</li>
+              </ul>
+              <div class="session-card__footer">
+                <span class="session-card__note">Custom quoted</span>
+                <button type="button" class="btn-outline-gold btn-sm inquire-btn" data-interest="Signature Portrait Session">Inquire</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="session-card session-card--featured reveal-up">
+            <div class="session-card__media">
+              <img src="assets/images/p07.jpg" alt="Border collie with Blue Ridge mountain views" loading="lazy" />
+              <span class="session-card__tag">02</span>
+            </div>
+            <div class="session-card__body">
+              <h3>Photography &amp; Film</h3>
+              <p class="session-card__lead">Individualized photo and videography capturing your bond in motion.</p>
+              <ul class="session-card__list">
+                <li>Combined still portraits &amp; cinematic motion</li>
+                <li>Golden-hour mountain, forest, or water backdrops</li>
+                <li>Focus on authentic human-animal connection</li>
+                <li>Heirloom memories preserved forever</li>
+              </ul>
+              <div class="session-card__footer">
+                <span class="session-card__note">Most Requested</span>
+                <button type="button" class="btn-gold btn-sm inquire-btn" data-interest="Photography & Videography Session">Inquire</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="session-card reveal-up">
+            <div class="session-card__media">
+              <img src="assets/images/p40.jpg" alt="Brittany spaniel on wooden bridge in autumn" loading="lazy" />
+              <span class="session-card__tag">03</span>
+            </div>
+            <div class="session-card__body">
+              <h3>Multi-Pet &amp; Travel</h3>
+              <p class="session-card__lead">Relaxed sessions for multiple dogs, horses, and destination adventures.</p>
+              <ul class="session-card__list">
+                <li>Dogs, puppies, horses &amp; companions welcome</li>
+                <li>Multiple settings with varied natural light</li>
+                <li>Available for travel shoots beyond Flat Rock</li>
+                <li>Fun, unhurried, animal-centered experience</li>
+              </ul>
+              <div class="session-card__footer">
+                <span class="session-card__note">Custom quoted</span>
+                <button type="button" class="btn-outline-gold btn-sm inquire-btn" data-interest="Multi-Pet / Travel / Equine Session">Inquire</button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 06. TESTIMONIALS (ALL 3 VERBATIM REVIEWS) -->
+    <section id="testimonials" class="testimonials" aria-label="Client Testimonials">
+      <div class="container">
+        <div class="testimonials__head reveal-up">
+          <p class="eyebrow">Kind Words</p>
+          <h2 class="section-title">Testimonials</h2>
+        </div>
+
+        <div class="testimonials__grid">
+          <article class="testimonial-card reveal-up">
+            <div class="testimonial-card__top">
+              <img src="assets/images/p35.jpg" alt="Puppy portrait" class="testimonial-card__avatar" loading="lazy" />
+              <div>
+                <h3 class="testimonial-card__name">Angela B.</h3>
+                <span class="testimonial-card__meta">Puppy Portrait Session</span>
+              </div>
+            </div>
+            <p class="testimonial-card__quote">
+              &ldquo;Darcy is amazing to work with if you want to capture the moments that matter &ndash; she has an exceptional ability to truly see dogs and people for who they are. Puppies can be a whirlwind, but she captured [my puppy's] essence with stunning clarity &ndash; the confidence, the curiosity, the spark! Darcy is someone I trust, and I highly recommend working with her! Can&rsquo;t wait for our next session!&rdquo;
+            </p>
+          </article>
+
+          <article class="testimonial-card reveal-up">
+            <div class="testimonial-card__top">
+              <img src="assets/images/p04.jpg" alt="Two border collies in forest" class="testimonial-card__avatar" loading="lazy" />
+              <div>
+                <h3 class="testimonial-card__name">Monique P.</h3>
+                <span class="testimonial-card__meta">Two Dogs &nbsp;·&nbsp; Pennsylvania</span>
+              </div>
+            </div>
+            <p class="testimonial-card__quote">
+              &ldquo;How lucky I was to work with Darcy recently! We met in Pennsylvania and had the opportunity to capture over 1,000 photos of my two very special dogs. Darcy chose a beautiful setting, with plenty of variety and absolutely amazing lighting. Her experience, patience, and natural ease with the process helped my dogs bring out their best for the camera! And the result? 12 absolutely perfect portraits that I will treasure forever.&rdquo;
+            </p>
+          </article>
+
+          <article class="testimonial-card reveal-up">
+            <div class="testimonial-card__top">
+              <img src="assets/images/p22.jpg" alt="Cocker spaniel on dock at sunset" class="testimonial-card__avatar" loading="lazy" />
+              <div>
+                <h3 class="testimonial-card__name">Erin L.</h3>
+                <span class="testimonial-card__meta">Returning Client &nbsp;·&nbsp; Horses &amp; Dogs</span>
+              </div>
+            </div>
+            <p class="testimonial-card__quote">
+              &ldquo;Darcy&lsquo;s pictures are absolutely breathtaking and having worked with her on several different occasions for different shoots, she truly captures the essence of the human animal bond. The animals all love her and she always makes the experience very fun and relaxed. I absolutely treasure the pictures that Darcy has captured of my horses and dogs and highly recommend her services!&rdquo;
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- HORIZONTAL LOCATIONS STRIP (inspired by "Locaciones Jugables" reference) -->
+    <section class="locations" aria-label="Favorite Session Settings">
+      <div class="container locations__layout">
+        <div class="locations__info reveal-up">
+          <p class="eyebrow">Western North Carolina</p>
+          <h2 class="section-title">Iconic <span class="gold-italic">Settings</span></h2>
+          <p class="locations__desc">
+            From moss-draped waterfalls and misty pines to sweeping Blue Ridge overlooks and quiet coastal docks, every backdrop is chosen to honor your pet's story.
+          </p>
+          <div class="locations__controls">
+            <button type="button" class="circle-btn" id="locPrev" aria-label="Scroll locations left">
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M15 18l-6-6 6-6"/></svg>
+            </button>
+            <button type="button" class="circle-btn" id="locNext" aria-label="Scroll locations right">
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M9 6l6 6-6 6"/></svg>
+            </button>
+          </div>
+        </div>
+
+        <div class="locations__track" id="locationsTrack">
+          <button type="button" class="loc-card" data-filter-jump="water">
+            <img src="assets/images/p01.jpg" alt="Waterfalls setting" loading="lazy" />
+            <div class="loc-card__overlay">
+              <span class="loc-card__title">Hidden Waterfalls</span>
+              <span class="loc-card__sub">View Water &amp; Shores</span>
+            </div>
+          </button>
+          <button type="button" class="loc-card" data-filter-jump="forest">
+            <img src="assets/images/p03.jpg" alt="Misty woodlands setting" loading="lazy" />
+            <div class="loc-card__overlay">
+              <span class="loc-card__title">Misty Woodlands</span>
+              <span class="loc-card__sub">View Forest &amp; Mist</span>
+            </div>
+          </button>
+          <button type="button" class="loc-card" data-filter-jump="mountains">
+            <img src="assets/images/p07.jpg" alt="Blue Ridge Mountains setting" loading="lazy" />
+            <div class="loc-card__overlay">
+              <span class="loc-card__title">Blue Ridge Views</span>
+              <span class="loc-card__sub">View Mountains &amp; Trails</span>
+            </div>
+          </button>
+          <button type="button" class="loc-card" data-filter-jump="water">
+            <img src="assets/images/p16.jpg" alt="Coastal shore setting" loading="lazy" />
+            <div class="loc-card__overlay">
+              <span class="loc-card__title">Coastal Shores</span>
+              <span class="loc-card__sub">View Water &amp; Shores</span>
+            </div>
+          </button>
+          <button type="button" class="loc-card" data-filter-jump="mountains">
+            <img src="assets/images/p40.jpg" alt="Autumn wooden bridge setting" loading="lazy" />
+            <div class="loc-card__overlay">
+              <span class="loc-card__title">Autumn Bridges</span>
+              <span class="loc-card__sub">View Mountains &amp; Trails</span>
+            </div>
+          </button>
+          <button type="button" class="loc-card" data-filter-jump="water">
+            <img src="assets/images/p22.jpg" alt="Sunset dock setting" loading="lazy" />
+            <div class="loc-card__overlay">
+              <span class="loc-card__title">Golden Docks</span>
+              <span class="loc-card__sub">View Water &amp; Shores</span>
+            </div>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- 07. MOODY FULL-BLEED CONTACT SECTION (verbatim form & bridge banner) -->
+    <section id="contact" class="contact" aria-label="Contact Darcy Rae">
+      <div class="contact__bg scroll-zoom-media">
+        <img src="assets/images/contact-bridge.png" alt="Woman standing on a suspension bridge interacting with a dark dog" loading="lazy" />
+      </div>
+      <div class="contact__overlay" aria-hidden="true"></div>
+
+      <div class="container contact__inner">
+        <div class="contact__copy reveal-up">
+          <p class="eyebrow">Let's Talk</p>
+          <h2 class="section-title">Get in <span class="gold-italic">touch</span></h2>
+          <p class="contact__lead">
+            Send me a message and I'll reply as soon as I am able! I look forward to hearing from you!
+          </p>
+          <div class="contact__meta">
+            <div>
+              <span class="contact__meta-label">Based In</span>
+              <span class="contact__meta-val">Flat Rock, NC &middot; Western North Carolina</span>
+            </div>
+            <div>
+              <span class="contact__meta-label">Services</span>
+              <span class="contact__meta-val">Individualized Pet Photography &amp; Videography</span>
+            </div>
+          </div>
+        </div>
+
+        <form class="contact__form reveal-up" id="contactForm" novalidate>
+          <div class="field">
+            <label for="contactName">Name <span aria-hidden="true">*</span></label>
+            <input type="text" id="contactName" name="name" required autocomplete="name" placeholder="Your full name" />
+          </div>
+          <div class="field">
+            <label for="contactEmail">Email address <span aria-hidden="true">*</span></label>
+            <input type="email" id="contactEmail" name="email" required autocomplete="email" placeholder="you@example.com" />
+          </div>
+          <div class="field">
+            <label for="contactInterest">Session Interest</label>
+            <select id="contactInterest" name="interest">
+              <option value="General Inquiry">General Inquiry</option>
+              <option value="Signature Portrait Session">Signature Portrait Session</option>
+              <option value="Photography & Videography Session">Photography &amp; Videography Session</option>
+              <option value="Multi-Pet / Travel / Equine Session">Multi-Pet / Travel / Equine Session</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="contactMessage">Message <span aria-hidden="true">*</span></label>
+            <textarea id="contactMessage" name="message" rows="4" required placeholder="Tell me about your pet(s) and the moments you'd love to capture..."></textarea>
+          </div>
+
+          <button type="submit" class="btn-gold contact__submit">Send Message</button>
+          <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER (woodland atmospheric band inspired by Nanuq) -->
+  <footer class="site-footer">
+    <div class="site-footer__bg" aria-hidden="true">
+      <img src="assets/images/p03.jpg" alt="" loading="lazy" />
+    </div>
+    <div class="site-footer__overlay" aria-hidden="true"></div>
+    <div class="container site-footer__inner">
+      <a href="#home" class="footer-logo" aria-label="Back to top">
+        <img src="assets/images/logo.png" alt="Photography by Darcy Rae" />
+      </a>
+      <nav class="footer-nav" aria-label="Footer navigation">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#portfolio">Portfolio</a>
+        <a href="#testimonials">Testimonials</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <div class="footer-bottom">
+        <p>&copy; 2026 Photography by Darcy Rae &nbsp;·&nbsp; Flat Rock, NC</p>
+        <button type="button" class="to-top-btn" id="toTopBtn" aria-label="Scroll back to top">
+          <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M18 15l-6-6-6 6"/></svg>
+          <span>Top</span>
+        </button>
+      </div>
+    </div>
+  </footer>
+
+  <!-- FULL-SCREEN LIGHTBOX MODAL -->
+  <dialog class="lightbox" id="lightbox" aria-label="Portfolio image viewer">
+    <div class="lightbox__backdrop" data-close-lightbox></div>
+    <div class="lightbox__toolbar">
+      <span class="lightbox__counter" id="lightboxCounter">01 / 40</span>
+      <div class="lightbox__tools">
+        <button type="button" class="lightbox__icon-btn" id="lightboxZoomBtn" aria-label="Toggle zoom" title="Zoom image">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.35-4.35M11 8v6M8 11h6"/></svg>
+        </button>
+        <button type="button" class="lightbox__icon-btn" id="lightboxClose" aria-label="Close lightbox" title="Close (Esc)">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M18 6L6 18M6 6l12 12"/></svg>
+        </button>
+      </div>
+    </div>
+
+    <button type="button" class="lightbox__nav lightbox__nav--prev" id="lightboxPrev" aria-label="Previous image">
+      <svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M15 18l-6-6 6-6"/></svg>
+    </button>
+
+    <figure class="lightbox__figure">
+      <img src="" alt="" id="lightboxImg" />
+      <figcaption id="lightboxCaption"></figcaption>
+    </figure>
+
+    <button type="button" class="lightbox__nav lightbox__nav--next" id="lightboxNext" aria-label="Next image">
+      <svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M9 6l6 6-6 6"/></svg>
+    </button>
+  </dialog>
+
+  <script src="app.js" defer></script>
+</body>
+</html>
